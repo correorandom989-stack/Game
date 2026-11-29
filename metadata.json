@@ -1,0 +1,6 @@
+{
+  "name": "Estadio Pro 3D",
+  "description": "Juego de fútbol 3D arcade 5v5 con físicas de precisión, porteros inteligentes y cámara de transmisión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
